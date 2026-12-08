@@ -1,6 +1,6 @@
-cmake_minimum_required(VERSION 3.5)
+cmake_minimum_required(VERSION 3.10)
 
-project(libaiff)
+project(libaiff VERSION 5.1.0)
 
 include(CheckLibraryExists)
 check_library_exists("m" "sin" "" HAVE_LIBM)
