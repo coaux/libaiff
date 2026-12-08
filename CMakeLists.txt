@@ -1,8 +1,9 @@
-cmake_minimum_required(VERSION 3.10)
+cmake_minimum_required(VERSION 4.3)
 
 project(libaiff
   VERSION 5.1.1
   LANGUAGES C
+  SPDX_LICENSE MIT
 )
 
 include(CheckLibraryExists)
