@@ -4,7 +4,8 @@
 
 ------------------------------------------------------------------------
 
-## Contents
+<details>
+<summary><strong>Contents</strong></summary>
 
 1.  [About LibAiff](#section1)
 2.  [About Audio IFF](#section2)
@@ -20,6 +21,8 @@
 12. [Writing sound data](#section12)
 13. [Markers](#section13)
 14. [Instrument data](#section14)
+
+</details>
 
 ------------------------------------------------------------------------
 
