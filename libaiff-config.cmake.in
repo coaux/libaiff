@@ -1,0 +1,9 @@
+set(LIBAIFF_VERSION @CMAKE_PROJECT_VERSION@)
+
+@PACKAGE_INIT@
+
+include("${CMAKE_CURRENT_LIST_DIR}/libaiff-targets.cmake")
+
+include(CMakeFindDependencyMacro)
+
+find_dependency(Threads)
